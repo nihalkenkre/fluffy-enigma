@@ -1,0 +1,7 @@
+[build_system]
+requires = ['setuptools', 'setuptools-scm']
+build-backend = 'setuptools.build_meta'
+
+[project]
+name = 'vulkan'
+version = "1.0.0"
